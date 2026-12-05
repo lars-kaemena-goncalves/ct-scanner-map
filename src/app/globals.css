@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+.maplibregl-popup-content {
+  border-radius: 10px;
+  padding: 12px 14px;
+}
