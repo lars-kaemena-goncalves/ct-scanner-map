@@ -74,3 +74,10 @@ create table if not exists scrape_runs (
   error        text
 );
 create index if not exists scrape_runs_source_time_idx on scrape_runs (source_id, ran_at desc);
+
+-- How often each airport page was opened. Feeds "most searched" on the landing page.
+create table if not exists airport_views (
+  icao        text primary key references airports(icao) on delete cascade,
+  views       bigint not null default 0,
+  updated_at  timestamptz not null default now()
+);

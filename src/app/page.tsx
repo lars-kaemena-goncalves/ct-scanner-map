@@ -1,39 +1,55 @@
-import Explorer from "@/components/Explorer";
-import { getAirportData } from "@/lib/data";
+import Link from "next/link";
+import { Codes, CoverageBadge } from "@/components/Badge";
+import SearchBox from "@/components/SearchBox";
+import { getAirportData, getTopAirports } from "@/lib/data";
+import { toSearchEntries } from "@/lib/entries";
+import { countryName } from "@/lib/format";
 
 export default async function Home() {
-  const { airports } = await getAirportData();
-  const withCt = airports.filter((a) => a.ct === "all" || a.ct === "some").length;
-  const with2l = airports.filter((a) => a.liquids === "all" || a.liquids === "some").length;
+  const [{ airports }, top] = await Promise.all([getAirportData(), getTopAirports()]);
 
   return (
-    <div>
-      <section className="max-w-3xl">
-        <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Can my liquids and laptop stay in the bag?</h1>
-        <p className="mt-3 text-lg text-slate-600">
-          New CT scanners at airport security mean you no longer unpack electronics, and at many airports you can carry liquids up to 2 litres.
-          But rollout is uneven, often terminal by terminal. Check before you fly.
-        </p>
+    <div className="mx-auto max-w-3xl">
+      <h1 className="text-4xl font-semibold leading-[1.1] tracking-tight text-ink sm:text-5xl">Can my liquids and laptop stay in the bag?</h1>
+      <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
+        Check CT scanners and liquid limits at {airports.length} European airports, terminal by terminal.
+      </p>
+
+      <div className="mt-12">
+        <SearchBox entries={toSearchEntries(airports)} autoFocus />
+      </div>
+
+      <section className="mt-16">
+        <h2 className="text-sm font-medium uppercase tracking-[0.08em] text-muted">Most searched</h2>
+        <ol className="mt-4 border-t border-line">
+          {top.map((a, i) => (
+            <li key={a.icao} className="border-b border-line">
+              <Link
+                href={`/airport/${a.iata.toLowerCase()}`}
+                className="group grid grid-cols-[2rem_1fr_auto] items-baseline gap-x-4 gap-y-1 py-4 transition-colors sm:grid-cols-[2rem_1fr_auto_auto]"
+              >
+                <span className="text-sm text-muted">{i + 1}</span>
+                <span>
+                  <span className="text-lg text-ink underline-offset-4 group-hover:underline">{a.name}</span>
+                  <span className="block text-sm text-muted sm:ml-2 sm:inline">
+                    {a.city}, {countryName(a.country)}
+                  </span>
+                </span>
+                <span className="col-span-2 col-start-2 flex flex-wrap gap-x-5 gap-y-1 sm:col-span-1 sm:col-start-3">
+                  <CoverageBadge kind="ct" value={a.ct} />
+                  <CoverageBadge kind="liquids" value={a.liquids} />
+                </span>
+                <span className="col-start-3 row-start-1 text-right sm:col-start-4">
+                  <Codes iata={a.iata} icao={a.icao} />
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ol>
+        <Link href="/airports" className="mt-6 inline-block text-[15px] text-accent underline-offset-4 hover:underline">
+          Browse all {airports.length} airports on a list or map →
+        </Link>
       </section>
-
-      <dl className="mt-6 grid max-w-2xl grid-cols-3 gap-3">
-        <Stat label="Airports tracked" value={airports.length} />
-        <Stat label="With CT scanners" value={withCt} />
-        <Stat label="Allow liquids over 100 ml" value={with2l} />
-      </dl>
-
-      <section className="mt-8">
-        <Explorer airports={airports} />
-      </section>
-    </div>
-  );
-}
-
-function Stat({ label, value }: { label: string; value: number }) {
-  return (
-    <div className="rounded-xl border border-slate-200 bg-white px-4 py-3">
-      <dt className="text-xs text-slate-500">{label}</dt>
-      <dd className="text-2xl font-semibold tabular-nums text-slate-900">{value}</dd>
     </div>
   );
 }

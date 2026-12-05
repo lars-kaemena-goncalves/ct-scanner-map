@@ -25,6 +25,7 @@ function toGeoJson(airports: Airport[]): GeoJSON.FeatureCollection {
       geometry: { type: "Point", coordinates: [a.lon, a.lat] },
       properties: {
         iata: a.iata,
+        icao: a.icao,
         name: a.name,
         place: `${a.city}, ${countryName(a.country)}`,
         ct: a.ct,
@@ -77,15 +78,15 @@ export default function AirportMap({ airports }: { airports: Airport[] }) {
       m.on("click", "airports", (e) => {
         const f = e.features?.[0];
         if (!f || f.geometry.type !== "Point") return;
-        const p = f.properties as { iata: string; name: string; place: string; ct: Airport["ct"]; liquids: Airport["liquids"] };
+        const p = f.properties as { iata: string; icao: string; name: string; place: string; ct: Airport["ct"]; liquids: Airport["liquids"] };
         new Popup({ offset: 12 })
           .setLngLat(f.geometry.coordinates as [number, number])
           .setHTML(
             `<div style="font-family:inherit;min-width:180px">
-              <strong style="font-size:15px">${escapeHtml(p.name)} (${escapeHtml(p.iata)})</strong>
-              <div style="color:#64748b;font-size:12px">${escapeHtml(p.place)}</div>
+              <strong style="font-size:15px;font-weight:600">${escapeHtml(p.name)}</strong> <span style="color:#6b6b6b;font-size:13px">${escapeHtml(p.iata)} / ${escapeHtml(p.icao)}</span>
+              <div style="color:#6b6b6b;font-size:12px;margin-top:2px">${escapeHtml(p.place)}</div>
               <div style="margin-top:6px;font-size:13px">${COVERAGE_TEXT.ct[p.ct]}<br/>${COVERAGE_TEXT.liquids[p.liquids]}</div>
-              <a href="/airport/${escapeHtml(p.iata.toLowerCase())}" style="display:inline-block;margin-top:8px;color:#0284c7;font-weight:600">Terminal details →</a>
+              <a href="/airport/${escapeHtml(p.iata.toLowerCase())}" style="display:inline-block;margin-top:8px;color:#0b57d0">Terminal details →</a>
             </div>`,
           )
           .addTo(m);
@@ -109,8 +110,8 @@ export default function AirportMap({ airports }: { airports: Airport[] }) {
 
   return (
     <div className="relative">
-      <div ref={container} className="h-[70vh] w-full overflow-hidden rounded-xl border border-slate-200" />
-      <div className="pointer-events-none absolute bottom-8 left-3 rounded-lg bg-white/95 px-3 py-2 text-xs text-slate-700 shadow">
+      <div ref={container} className="h-[70vh] w-full overflow-hidden border border-line" />
+      <div className="pointer-events-none absolute bottom-8 left-3 border border-line bg-white px-3 py-2 text-xs text-ink">
         {(["all", "some", "none", "unknown"] as const).map((k) => (
           <div key={k} className="flex items-center gap-2">
             <span className="inline-block h-3 w-3 rounded-full" style={{ background: COVERAGE_COLOR[k] }} />

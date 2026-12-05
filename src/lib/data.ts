@@ -187,3 +187,28 @@ export async function getSourceStatuses(): Promise<{ sources: SourceStatus[]; li
     })),
   };
 }
+
+/** Used until enough real page views exist. Busiest airports by 2025 traffic. */
+const FALLBACK_TOP = ["EGLL", "LFPG", "EHAM", "EDDF", "EDDM"];
+
+/** The five most opened airport pages, topped up with large hubs while data is sparse. */
+export async function getTopAirports(): Promise<Airport[]> {
+  "use cache";
+  cacheTag("top");
+  cacheLife("hours");
+
+  const { airports } = await getAirportData();
+  const byIcao = new Map(airports.map((a) => [a.icao, a]));
+  let ranked: string[] = [];
+  const sql = getSql();
+  if (sql) {
+    try {
+      const rows = await sql<{ icao: string }[]>`select icao from airport_views order by views desc, updated_at desc limit 5`;
+      ranked = rows.map((r) => r.icao);
+    } catch (error) {
+      console.error("top airports unavailable:", error);
+    }
+  }
+  const codes = [...new Set([...ranked, ...FALLBACK_TOP])].filter((c) => byIcao.has(c)).slice(0, 5);
+  return codes.map((c) => byIcao.get(c)!);
+}

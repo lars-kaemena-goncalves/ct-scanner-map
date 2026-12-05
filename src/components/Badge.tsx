@@ -1,27 +1,29 @@
 import { COVERAGE_TEXT, TRI_TEXT } from "@/lib/format";
 import type { Coverage, Tri } from "@/lib/types";
 
-const COVERAGE_STYLE: Record<Coverage, string> = {
-  all: "bg-emerald-100 text-emerald-900 ring-emerald-600/20",
-  some: "bg-amber-100 text-amber-900 ring-amber-600/20",
-  none: "bg-rose-100 text-rose-900 ring-rose-600/20",
-  unknown: "bg-slate-100 text-slate-700 ring-slate-500/20",
+// Status is shown as a small dot plus text, never colour alone.
+export const COVERAGE_COLOR: Record<Coverage, string> = {
+  all: "#1a7f4b",
+  some: "#c27c0e",
+  none: "#c4373a",
+  unknown: "#a3a3a3",
 };
-const COVERAGE_ICON: Record<Coverage, string> = { all: "●", some: "~", none: "○", unknown: "?" };
+const TRI_COLOR: Record<Tri, string> = { yes: COVERAGE_COLOR.all, no: COVERAGE_COLOR.none, unknown: COVERAGE_COLOR.unknown };
 
-const TRI_STYLE: Record<Tri, string> = {
-  yes: COVERAGE_STYLE.all,
-  no: COVERAGE_STYLE.none,
-  unknown: COVERAGE_STYLE.unknown,
-};
-const TRI_ICON: Record<Tri, string> = { yes: "✓", no: "✕", unknown: "?" };
-
-const base = "inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-medium ring-1 ring-inset whitespace-nowrap";
+function Dot({ color, half }: { color: string; half?: boolean }) {
+  return (
+    <span
+      aria-hidden
+      className="inline-block h-2 w-2 shrink-0 rounded-full"
+      style={half ? { background: `linear-gradient(90deg, ${color} 50%, transparent 50%)`, boxShadow: `inset 0 0 0 1.5px ${color}` } : { background: color }}
+    />
+  );
+}
 
 export function CoverageBadge({ kind, value }: { kind: "ct" | "liquids"; value: Coverage }) {
   return (
-    <span className={`${base} ${COVERAGE_STYLE[value]}`}>
-      <span aria-hidden>{COVERAGE_ICON[value]}</span>
+    <span className="inline-flex items-center gap-2 whitespace-nowrap text-sm text-ink">
+      <Dot color={COVERAGE_COLOR[value]} half={value === "some"} />
       {COVERAGE_TEXT[kind][value]}
     </span>
   );
@@ -29,16 +31,18 @@ export function CoverageBadge({ kind, value }: { kind: "ct" | "liquids"; value: 
 
 export function TriBadge({ kind, value }: { kind: "ct" | "liquids"; value: Tri }) {
   return (
-    <span className={`${base} ${TRI_STYLE[value]}`}>
-      <span aria-hidden>{TRI_ICON[value]}</span>
+    <span className="inline-flex items-center gap-2 whitespace-nowrap text-sm text-ink">
+      <Dot color={TRI_COLOR[value]} />
       {TRI_TEXT[kind][value]}
     </span>
   );
 }
 
-export const COVERAGE_COLOR: Record<Coverage, string> = {
-  all: "#059669",
-  some: "#d97706",
-  none: "#e11d48",
-  unknown: "#94a3b8",
-};
+export function Codes({ iata, icao, size = "sm" }: { iata: string; icao: string; size?: "sm" | "lg" }) {
+  return (
+    <span className={`inline-flex items-baseline gap-1.5 whitespace-nowrap tracking-wide ${size === "lg" ? "text-2xl" : "text-sm"}`}>
+      <span className="font-semibold text-ink">{iata}</span>
+      <span className="text-muted">/ {icao}</span>
+    </span>
+  );
+}
