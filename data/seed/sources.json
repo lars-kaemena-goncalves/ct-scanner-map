@@ -16,5 +16,11 @@
     "icao": "EDDM",
     "url": "https://www.munich-airport.de/sicherheits-und-passkontrolle-3897036",
     "selector": "#main .cms-content-rows"
+  },
+  {
+    "id": "fmm-security",
+    "icao": "EDJA",
+    "url": "https://www.memmingen-airport.de/fliegen/sicherheits-und-passkontrolle/",
+    "selector": "div.container > div.bg-white > div.px-lg-5 > div.line_height_1_4x"
   }
 ]

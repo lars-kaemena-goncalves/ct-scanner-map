@@ -15,6 +15,9 @@ create table if not exists airports (
   updated_at  timestamptz not null default now()
 );
 
+-- Added Dec 2026.
+alter table airports add column if not exists official_url text;
+
 create table if not exists checkpoints (
   id              text primary key,
   airport_icao    text not null references airports(icao) on delete cascade,

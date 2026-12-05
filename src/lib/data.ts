@@ -20,6 +20,7 @@ type Row = {
   lat: number;
   lon: number;
   airport_note: string | null;
+  official_url: string | null;
   id: string;
   terminal: string;
   area: string | null;
@@ -40,7 +41,7 @@ async function loadFromDatabase(): Promise<Airport[] | null> {
   const sql = getSql();
   if (!sql) return null;
   const rows = await sql<Row[]>`
-    select a.icao, a.iata, a.name as airport_name, a.city, a.country, a.lat, a.lon, a.note as airport_note,
+    select a.icao, a.iata, a.name as airport_name, a.city, a.country, a.lat, a.lon, a.note as airport_note, a.official_url,
            c.id, c.terminal, c.area, c.name, c.type, c.ct_scanner, c.liquids_lifted, c.notes,
            c.source_url, c.source_type, c.source_title, c.observed_at,
            coalesce(v.up, 0)::int as up, coalesce(v.down, 0)::int as down
@@ -92,6 +93,7 @@ async function loadFromDatabase(): Promise<Airport[] | null> {
       lat: head.lat,
       lon: head.lon,
       note: head.airport_note,
+      officialUrl: head.official_url,
       terminals: [...terminals.values()],
     }),
   );

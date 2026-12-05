@@ -1,4 +1,18 @@
 {
+  "BIKF": {
+    "city": "Reykjavik",
+    "country": "IS",
+    "lat": 63.985,
+    "lon": -22.6056,
+    "tz": "Atlantic/Reykjavik"
+  },
+  "BKPR": {
+    "city": "Lipjan",
+    "country": "XK",
+    "lat": 42.57283,
+    "lon": 21.03583,
+    "tz": "Europe/Belgrade"
+  },
   "EBBR": {
     "city": "Brussels",
     "country": "BE",
@@ -6,11 +20,25 @@
     "lon": 4.2904,
     "tz": "Europe/Brussels"
   },
+  "EBCI": {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.2736,
+    "lon": 4.271,
+    "tz": "Europe/Brussels"
+  },
   "EDDB": {
     "city": "Berlin",
     "country": "DE",
     "lat": 52.36217,
     "lon": 13.50067,
+    "tz": "Europe/Berlin"
+  },
+  "EDDC": {
+    "city": "Dresden",
+    "country": "DE",
+    "lat": 51.1328,
+    "lon": 13.7672,
     "tz": "Europe/Berlin"
   },
   "EDDF": {
@@ -55,6 +83,13 @@
     "lon": 11.0669,
     "tz": "Europe/Berlin"
   },
+  "EDDP": {
+    "city": "Leipzig",
+    "country": "DE",
+    "lat": 51.4324,
+    "lon": 12.2416,
+    "tz": "Europe/Berlin"
+  },
   "EDDS": {
     "city": "Stuttgart",
     "country": "DE",
@@ -69,6 +104,20 @@
     "lon": 9.68508,
     "tz": "Europe/Berlin"
   },
+  "EDDW": {
+    "city": "Bremen",
+    "country": "DE",
+    "lat": 53.0475,
+    "lon": 8.78667,
+    "tz": "Europe/Berlin"
+  },
+  "EDFH": {
+    "city": "Hahn",
+    "country": "DE",
+    "lat": 49.9487,
+    "lon": 7.26389,
+    "tz": "Europe/Berlin"
+  },
   "EDJA": {
     "city": "Memmingen",
     "country": "DE",
@@ -76,11 +125,67 @@
     "lon": 10.2395,
     "tz": "Europe/Berlin"
   },
+  "EDLP": {
+    "city": "Paderborn",
+    "country": "DE",
+    "lat": 51.6141,
+    "lon": 8.61632,
+    "tz": "Europe/Berlin"
+  },
+  "EDLV": {
+    "city": "Weeze",
+    "country": "DE",
+    "lat": 51.6024,
+    "lon": 6.14217,
+    "tz": "Europe/Berlin"
+  },
+  "EDLW": {
+    "city": "Dortmund",
+    "country": "DE",
+    "lat": 51.5183,
+    "lon": 7.61224,
+    "tz": "Europe/Berlin"
+  },
+  "EDNY": {
+    "city": "Friedrichshafen",
+    "country": "DE",
+    "lat": 47.6713,
+    "lon": 9.51149,
+    "tz": "Europe/Berlin"
+  },
+  "EDSB": {
+    "city": "Baden-Baden",
+    "country": "DE",
+    "lat": 48.7794,
+    "lon": 8.0805,
+    "tz": "Europe/Berlin"
+  },
+  "EETN": {
+    "city": "Tallinn",
+    "country": "EE",
+    "lat": 59.4133,
+    "lon": 24.8328,
+    "tz": "Europe/Tallinn"
+  },
+  "EFHK": {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.3172,
+    "lon": 24.9633,
+    "tz": "Europe/Helsinki"
+  },
   "EGAA": {
     "city": "Belfast",
     "country": "GB",
     "lat": 54.6575,
     "lon": -6.21583,
+    "tz": "Europe/London"
+  },
+  "EGAC": {
+    "city": "Belfast",
+    "country": "GB",
+    "lat": 54.6181,
+    "lon": -5.8725,
     "tz": "Europe/London"
   },
   "EGBB": {
@@ -97,11 +202,25 @@
     "lon": -2.27495,
     "tz": "Europe/London"
   },
+  "EGFF": {
+    "city": "Cardiff",
+    "country": "GB",
+    "lat": 51.3967,
+    "lon": -3.34333,
+    "tz": "Europe/London"
+  },
   "EGGD": {
     "city": "Bristol",
     "country": "GB",
     "lat": 51.3827,
     "lon": -2.71909,
+    "tz": "Europe/London"
+  },
+  "EGGP": {
+    "city": "Liverpool",
+    "country": "GB",
+    "lat": 53.3336,
+    "lon": -2.84972,
     "tz": "Europe/London"
   },
   "EGGW": {
@@ -111,11 +230,39 @@
     "lon": -0.36833,
     "tz": "Europe/London"
   },
+  "EGHH": {
+    "city": "Bournemouth",
+    "country": "GB",
+    "lat": 50.78,
+    "lon": -1.8425,
+    "tz": "Europe/London"
+  },
+  "EGHI": {
+    "city": "Southampton",
+    "country": "GB",
+    "lat": 50.9503,
+    "lon": -1.3568,
+    "tz": "Europe/London"
+  },
+  "EGJJ": {
+    "city": "Saint Helier",
+    "country": "JE",
+    "lat": 49.2079,
+    "lon": -2.19551,
+    "tz": "Europe/Jersey"
+  },
   "EGKK": {
     "city": "London",
     "country": "GB",
     "lat": 51.1481,
     "lon": -0.19028,
+    "tz": "Europe/London"
+  },
+  "EGLC": {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.5053,
+    "lon": 0.05528,
     "tz": "Europe/London"
   },
   "EGLL": {
@@ -132,6 +279,48 @@
     "lon": 0.69556,
     "tz": "Europe/London"
   },
+  "EGNM": {
+    "city": "Leeds",
+    "country": "GB",
+    "lat": 53.8659,
+    "lon": -1.66057,
+    "tz": "Europe/London"
+  },
+  "EGNT": {
+    "city": "Newcastle",
+    "country": "GB",
+    "lat": 55.0375,
+    "lon": -1.69167,
+    "tz": "Europe/London"
+  },
+  "EGNX": {
+    "city": "Nottingham",
+    "country": "GB",
+    "lat": 52.8311,
+    "lon": -1.32806,
+    "tz": "Europe/London"
+  },
+  "EGPD": {
+    "city": "Aberdeen",
+    "country": "GB",
+    "lat": 57.2019,
+    "lon": -2.19778,
+    "tz": "Europe/London"
+  },
+  "EGPE": {
+    "city": "Inverness",
+    "country": "GB",
+    "lat": 57.5425,
+    "lon": -4.0475,
+    "tz": "Europe/London"
+  },
+  "EGPF": {
+    "city": "Glasgow",
+    "country": "GB",
+    "lat": 55.8719,
+    "lon": -4.43306,
+    "tz": "Europe/London"
+  },
   "EGPH": {
     "city": "Edinburgh",
     "country": "GB",
@@ -146,12 +335,40 @@
     "lon": 0.235,
     "tz": "Europe/London"
   },
+  "EGTE": {
+    "city": "Exeter",
+    "country": "GB",
+    "lat": 50.7344,
+    "lon": -3.41389,
+    "tz": "Europe/London"
+  },
   "EHAM": {
     "city": "Amsterdam",
     "country": "NL",
     "lat": 52.3086,
     "lon": 4.76389,
     "tz": "Europe/Amsterdam"
+  },
+  "EHEH": {
+    "city": "Eindhoven",
+    "country": "NL",
+    "lat": 51.4501,
+    "lon": 5.37453,
+    "tz": "Europe/Amsterdam"
+  },
+  "EHRD": {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.9569,
+    "lon": 4.43722,
+    "tz": "Europe/Amsterdam"
+  },
+  "EICK": {
+    "city": "Cork",
+    "country": "IE",
+    "lat": 51.8413,
+    "lon": -8.49111,
+    "tz": "Europe/Dublin"
   },
   "EIDW": {
     "city": "Dublin",
@@ -181,6 +398,55 @@
     "lon": 12.656,
     "tz": "Europe/Copenhagen"
   },
+  "EKYT": {
+    "city": "Aalborg",
+    "country": "DK",
+    "lat": 57.09276,
+    "lon": 9.84924,
+    "tz": "Europe/Copenhagen"
+  },
+  "ELLX": {
+    "city": "Luxembourg",
+    "country": "LU",
+    "lat": 49.623333,
+    "lon": 6.204444,
+    "tz": "Europe/Luxembourg"
+  },
+  "ENBR": {
+    "city": "Bergen",
+    "country": "NO",
+    "lat": 60.2934,
+    "lon": 5.21814,
+    "tz": "Europe/Oslo"
+  },
+  "ENGM": {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 60.1939,
+    "lon": 11.1004,
+    "tz": "Europe/Oslo"
+  },
+  "ENTC": {
+    "city": "Tromsø",
+    "country": "NO",
+    "lat": 69.6833,
+    "lon": 18.9189,
+    "tz": "Europe/Oslo"
+  },
+  "ENVA": {
+    "city": "Trondheim",
+    "country": "NO",
+    "lat": 63.4578,
+    "lon": 10.924,
+    "tz": "Europe/Oslo"
+  },
+  "ENZV": {
+    "city": "Stavanger",
+    "country": "NO",
+    "lat": 58.8767,
+    "lon": 5.63778,
+    "tz": "Europe/Oslo"
+  },
   "EPGD": {
     "city": "Gdańsk",
     "country": "PL",
@@ -193,6 +459,41 @@
     "country": "PL",
     "lat": 50.0777,
     "lon": 19.7848,
+    "tz": "Europe/Warsaw"
+  },
+  "EPKT": {
+    "city": "Katowice",
+    "country": "PL",
+    "lat": 50.4743,
+    "lon": 19.08,
+    "tz": "Europe/Warsaw"
+  },
+  "EPMO": {
+    "city": "Warsaw",
+    "country": "PL",
+    "lat": 52.4511,
+    "lon": 20.6518,
+    "tz": "Europe/Warsaw"
+  },
+  "EPPO": {
+    "city": "Poznań",
+    "country": "PL",
+    "lat": 52.421,
+    "lon": 16.8263,
+    "tz": "Europe/Warsaw"
+  },
+  "EPRZ": {
+    "city": "Rzeszow",
+    "country": "PL",
+    "lat": 50.11,
+    "lon": 22.019,
+    "tz": "Europe/Warsaw"
+  },
+  "EPSC": {
+    "city": "Goleniow",
+    "country": "PL",
+    "lat": 53.5847,
+    "lon": 14.9022,
     "tz": "Europe/Warsaw"
   },
   "EPWA": {
@@ -209,6 +510,20 @@
     "lon": 16.8858,
     "tz": "Europe/Warsaw"
   },
+  "ESGG": {
+    "city": "Gothenburg",
+    "country": "SE",
+    "lat": 57.6628,
+    "lon": 12.2798,
+    "tz": "Europe/Stockholm"
+  },
+  "ESMS": {
+    "city": "Malmo",
+    "country": "SE",
+    "lat": 55.53631,
+    "lon": 13.3762,
+    "tz": "Europe/Stockholm"
+  },
   "ESSA": {
     "city": "Stockholm",
     "country": "SE",
@@ -223,6 +538,13 @@
     "lon": 23.9711,
     "tz": "Europe/Riga"
   },
+  "EYKA": {
+    "city": "Kaunas",
+    "country": "LT",
+    "lat": 54.9639,
+    "lon": 24.0848,
+    "tz": "Europe/Vilnius"
+  },
   "EYVI": {
     "city": "Vilnius",
     "country": "LT",
@@ -230,11 +552,179 @@
     "lon": 25.2858,
     "tz": "Europe/Vilnius"
   },
+  "GCFV": {
+    "city": "Fuerteventura Island",
+    "country": "ES",
+    "lat": 28.4527,
+    "lon": -13.8638,
+    "tz": "Atlantic/Canary"
+  },
+  "GCLA": {
+    "city": "Sta Cruz de la Palma",
+    "country": "ES",
+    "lat": 28.6265,
+    "lon": -17.7556,
+    "tz": "Atlantic/Canary"
+  },
+  "GCLP": {
+    "city": "Gran Canaria Island",
+    "country": "ES",
+    "lat": 27.9319,
+    "lon": -15.3866,
+    "tz": "Atlantic/Canary"
+  },
+  "GCRR": {
+    "city": "Lanzarote Island",
+    "country": "ES",
+    "lat": 28.9455,
+    "lon": -13.6052,
+    "tz": "Atlantic/Canary"
+  },
+  "GCTS": {
+    "city": "Tenerife Island",
+    "country": "ES",
+    "lat": 28.0445,
+    "lon": -16.5725,
+    "tz": "Atlantic/Canary"
+  },
+  "GCXO": {
+    "city": "Tenerife Island",
+    "country": "ES",
+    "lat": 28.4827,
+    "lon": -16.3415,
+    "tz": "Atlantic/Canary"
+  },
+  "LATI": {
+    "city": "Tirana",
+    "country": "AL",
+    "lat": 41.4147,
+    "lon": 19.7206,
+    "tz": "Europe/Tirane"
+  },
+  "LBBG": {
+    "city": "Burgas",
+    "country": "BG",
+    "lat": 42.5696,
+    "lon": 27.5152,
+    "tz": "Europe/Sofia"
+  },
+  "LBSF": {
+    "city": "Sofia",
+    "country": "BG",
+    "lat": 42.69669,
+    "lon": 23.41144,
+    "tz": "Europe/Sofia"
+  },
+  "LBWN": {
+    "city": "Varna",
+    "country": "BG",
+    "lat": 43.2321,
+    "lon": 27.8251,
+    "tz": "Europe/Sofia"
+  },
+  "LCLK": {
+    "city": "Larnaca",
+    "country": "CY",
+    "lat": 34.8751,
+    "lon": 33.6249,
+    "tz": "Asia/Nicosia"
+  },
+  "LCPH": {
+    "city": "Paphos",
+    "country": "CY",
+    "lat": 34.718,
+    "lon": 32.4857,
+    "tz": "Asia/Nicosia"
+  },
+  "LDDU": {
+    "city": "Dubrovnik",
+    "country": "HR",
+    "lat": 42.5614,
+    "lon": 18.2682,
+    "tz": "Europe/Zagreb"
+  },
+  "LDPL": {
+    "city": "Pula",
+    "country": "HR",
+    "lat": 44.8935,
+    "lon": 13.9222,
+    "tz": "Europe/Zagreb"
+  },
+  "LDSP": {
+    "city": "Split",
+    "country": "HR",
+    "lat": 43.5389,
+    "lon": 16.298,
+    "tz": "Europe/Zagreb"
+  },
+  "LDZA": {
+    "city": "Zagreb",
+    "country": "HR",
+    "lat": 45.7429,
+    "lon": 16.0688,
+    "tz": "Europe/Zagreb"
+  },
+  "LDZD": {
+    "city": "Zadar",
+    "country": "HR",
+    "lat": 44.1083,
+    "lon": 15.3467,
+    "tz": "Europe/Zagreb"
+  },
+  "LEAL": {
+    "city": "Alicante",
+    "country": "ES",
+    "lat": 38.2822,
+    "lon": -0.55816,
+    "tz": "Europe/Madrid"
+  },
+  "LEAS": {
+    "city": "Ranon",
+    "country": "ES",
+    "lat": 43.5636,
+    "lon": -6.03462,
+    "tz": "Europe/Madrid"
+  },
+  "LEBB": {
+    "city": "Bilbao",
+    "country": "ES",
+    "lat": 43.3011,
+    "lon": -2.91061,
+    "tz": "Europe/Madrid"
+  },
   "LEBL": {
     "city": "Barcelona",
     "country": "ES",
     "lat": 41.2971,
     "lon": 2.07846,
+    "tz": "Europe/Madrid"
+  },
+  "LEGE": {
+    "city": "Girona",
+    "country": "ES",
+    "lat": 41.901,
+    "lon": 2.76055,
+    "tz": "Europe/Madrid"
+  },
+  "LEGR": {
+    "city": "Granada",
+    "country": "ES",
+    "lat": 37.1887,
+    "lon": -3.77736,
+    "tz": "Europe/Madrid"
+  },
+  "LEIB": {
+    "city": "Ibiza",
+    "country": "ES",
+    "lat": 38.8729,
+    "lon": 1.37312,
+    "tz": "Europe/Madrid"
+  },
+  "LEJR": {
+    "city": "Jerez de la Forntera",
+    "country": "ES",
+    "lat": 36.7446,
+    "lon": -6.06011,
     "tz": "Europe/Madrid"
   },
   "LEMD": {
@@ -244,12 +734,131 @@
     "lon": -3.56676,
     "tz": "Europe/Madrid"
   },
+  "LEMG": {
+    "city": "Malaga",
+    "country": "ES",
+    "lat": 36.6749,
+    "lon": -4.49911,
+    "tz": "Europe/Madrid"
+  },
+  "LEMH": {
+    "city": "Menorca Island",
+    "country": "ES",
+    "lat": 39.8626,
+    "lon": 4.21865,
+    "tz": "Europe/Madrid"
+  },
   "LEPA": {
     "city": "Palma De Mallorca",
     "country": "ES",
     "lat": 39.5517,
     "lon": 2.73881,
     "tz": "Europe/Madrid"
+  },
+  "LERS": {
+    "city": "Reus",
+    "country": "ES",
+    "lat": 41.1474,
+    "lon": 1.16717,
+    "tz": "Europe/Madrid"
+  },
+  "LEST": {
+    "city": "Santiago de Compostela",
+    "country": "ES",
+    "lat": 42.8963,
+    "lon": -8.41514,
+    "tz": "Europe/Madrid"
+  },
+  "LEVC": {
+    "city": "Valencia",
+    "country": "ES",
+    "lat": 39.4893,
+    "lon": -0.48162,
+    "tz": "Europe/Madrid"
+  },
+  "LEXJ": {
+    "city": "Santander",
+    "country": "ES",
+    "lat": 43.4271,
+    "lon": -3.82001,
+    "tz": "Europe/Madrid"
+  },
+  "LEZL": {
+    "city": "Sevilla",
+    "country": "ES",
+    "lat": 37.418,
+    "lon": -5.89311,
+    "tz": "Europe/Madrid"
+  },
+  "LFBD": {
+    "city": "Bordeaux/Merignac",
+    "country": "FR",
+    "lat": 44.8283,
+    "lon": -0.71556,
+    "tz": "Europe/Paris"
+  },
+  "LFBO": {
+    "city": "Toulouse/Blagnac",
+    "country": "FR",
+    "lat": 43.6291,
+    "lon": 1.36382,
+    "tz": "Europe/Paris"
+  },
+  "LFBZ": {
+    "city": "Biarritz/Anglet/Bayonne",
+    "country": "FR",
+    "lat": 43.4684,
+    "lon": -1.52332,
+    "tz": "Europe/Paris"
+  },
+  "LFKB": {
+    "city": "Bastia/Poretta",
+    "country": "FR",
+    "lat": 42.5527,
+    "lon": 9.48373,
+    "tz": "Europe/Paris"
+  },
+  "LFKJ": {
+    "city": "Ajaccio/Napoleon Bonaparte",
+    "country": "FR",
+    "lat": 41.9236,
+    "lon": 8.80292,
+    "tz": "Europe/Paris"
+  },
+  "LFLL": {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.7264,
+    "lon": 5.09083,
+    "tz": "Europe/Paris"
+  },
+  "LFML": {
+    "city": "Marseille",
+    "country": "FR",
+    "lat": 43.43927,
+    "lon": 5.22142,
+    "tz": "Europe/Paris"
+  },
+  "LFMN": {
+    "city": "Nice",
+    "country": "FR",
+    "lat": 43.6584,
+    "lon": 7.21587,
+    "tz": "Europe/Paris"
+  },
+  "LFMT": {
+    "city": "Montpellier/Mediterranee",
+    "country": "FR",
+    "lat": 43.5762,
+    "lon": 3.96301,
+    "tz": "Europe/Paris"
+  },
+  "LFOB": {
+    "city": "Beauvais/Tille",
+    "country": "FR",
+    "lat": 49.4544,
+    "lon": 2.11278,
+    "tz": "Europe/Paris"
   },
   "LFPG": {
     "city": "Paris",
@@ -258,12 +867,201 @@
     "lon": 2.55,
     "tz": "Europe/Paris"
   },
+  "LFPO": {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.7253,
+    "lon": 2.35944,
+    "tz": "Europe/Paris"
+  },
+  "LFQQ": {
+    "city": "Lille/Lesquin",
+    "country": "FR",
+    "lat": 50.5619,
+    "lon": 3.08944,
+    "tz": "Europe/Paris"
+  },
+  "LFRN": {
+    "city": "Rennes/Saint-Jacques",
+    "country": "FR",
+    "lat": 48.0695,
+    "lon": -1.73479,
+    "tz": "Europe/Paris"
+  },
+  "LFRS": {
+    "city": "Nantes",
+    "country": "FR",
+    "lat": 47.1532,
+    "lon": -1.61073,
+    "tz": "Europe/Paris"
+  },
+  "LFSB": {
+    "city": "Bale/Mulhouse",
+    "country": "FR",
+    "lat": 47.5896,
+    "lon": 7.52991,
+    "tz": "Europe/Paris"
+  },
+  "LFST": {
+    "city": "Strasbourg",
+    "country": "FR",
+    "lat": 48.5383,
+    "lon": 7.62823,
+    "tz": "Europe/Paris"
+  },
+  "LFTH": {
+    "city": "Toulon/Hyeres/Le Palyvestre",
+    "country": "FR",
+    "lat": 43.0973,
+    "lon": 6.14603,
+    "tz": "Europe/Paris"
+  },
   "LGAV": {
     "city": "Athens",
     "country": "GR",
     "lat": 37.9364,
     "lon": 23.9445,
     "tz": "Europe/Athens"
+  },
+  "LGIR": {
+    "city": "Heraklion",
+    "country": "GR",
+    "lat": 35.3397,
+    "lon": 25.1803,
+    "tz": "Europe/Athens"
+  },
+  "LGKF": {
+    "city": "Kefallinia Island",
+    "country": "GR",
+    "lat": 38.1201,
+    "lon": 20.5005,
+    "tz": "Europe/Athens"
+  },
+  "LGKO": {
+    "city": "Kos Island",
+    "country": "GR",
+    "lat": 36.7933,
+    "lon": 27.0917,
+    "tz": "Europe/Athens"
+  },
+  "LGKR": {
+    "city": "Kerkyra Island",
+    "country": "GR",
+    "lat": 39.6019,
+    "lon": 19.9117,
+    "tz": "Europe/Athens"
+  },
+  "LGMK": {
+    "city": "Mykonos Island",
+    "country": "GR",
+    "lat": 37.4351,
+    "lon": 25.3481,
+    "tz": "Europe/Athens"
+  },
+  "LGRP": {
+    "city": "Rodes Island",
+    "country": "GR",
+    "lat": 36.4054,
+    "lon": 28.0862,
+    "tz": "Europe/Athens"
+  },
+  "LGSA": {
+    "city": "Souda",
+    "country": "GR",
+    "lat": 35.5317,
+    "lon": 24.1497,
+    "tz": "Europe/Athens"
+  },
+  "LGSR": {
+    "city": "Santorini Island",
+    "country": "GR",
+    "lat": 36.3992,
+    "lon": 25.4793,
+    "tz": "Europe/Athens"
+  },
+  "LGTS": {
+    "city": "Thessaloniki",
+    "country": "GR",
+    "lat": 40.5197,
+    "lon": 22.9709,
+    "tz": "Europe/Athens"
+  },
+  "LGZA": {
+    "city": "Zakynthos Island",
+    "country": "GR",
+    "lat": 37.7509,
+    "lon": 20.8843,
+    "tz": "Europe/Athens"
+  },
+  "LHBP": {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.4369,
+    "lon": 19.2556,
+    "tz": "Europe/Budapest"
+  },
+  "LIBD": {
+    "city": "Bari",
+    "country": "IT",
+    "lat": 41.1389,
+    "lon": 16.7606,
+    "tz": "Europe/Rome"
+  },
+  "LIBP": {
+    "city": "Pescara",
+    "country": "IT",
+    "lat": 42.4317,
+    "lon": 14.1811,
+    "tz": "Europe/Rome"
+  },
+  "LIBR": {
+    "city": "Brindisi",
+    "country": "IT",
+    "lat": 40.6576,
+    "lon": 17.947,
+    "tz": "Europe/Rome"
+  },
+  "LICA": {
+    "city": "Lamezia Terme",
+    "country": "IT",
+    "lat": 38.9054,
+    "lon": 16.2423,
+    "tz": "Europe/Rome"
+  },
+  "LICC": {
+    "city": "Catania",
+    "country": "IT",
+    "lat": 37.4668,
+    "lon": 15.0664,
+    "tz": "Europe/Rome"
+  },
+  "LICJ": {
+    "city": "Palermo",
+    "country": "IT",
+    "lat": 38.176,
+    "lon": 13.091,
+    "tz": "Europe/Rome"
+  },
+  "LIEA": {
+    "city": "Alghero",
+    "country": "IT",
+    "lat": 40.6321,
+    "lon": 8.29077,
+    "tz": "Europe/Rome"
+  },
+  "LIEE": {
+    "city": "Cagliari",
+    "country": "IT",
+    "lat": 39.2515,
+    "lon": 9.05428,
+    "tz": "Europe/Rome"
+  },
+  "LIEO": {
+    "city": "Olbia",
+    "country": "IT",
+    "lat": 40.8987,
+    "lon": 9.51763,
+    "tz": "Europe/Rome"
   },
   "LIMC": {
     "city": "Milan",
@@ -279,6 +1077,20 @@
     "lon": 9.70417,
     "tz": "Europe/Rome"
   },
+  "LIMF": {
+    "city": "Torino",
+    "country": "IT",
+    "lat": 45.2008,
+    "lon": 7.64963,
+    "tz": "Europe/Rome"
+  },
+  "LIMJ": {
+    "city": "Genova",
+    "country": "IT",
+    "lat": 44.4133,
+    "lon": 8.8375,
+    "tz": "Europe/Rome"
+  },
   "LIML": {
     "city": "Milan",
     "country": "IT",
@@ -286,11 +1098,46 @@
     "lon": 9.27674,
     "tz": "Europe/Rome"
   },
+  "LIPE": {
+    "city": "Bologna",
+    "country": "IT",
+    "lat": 44.5354,
+    "lon": 11.2887,
+    "tz": "Europe/Rome"
+  },
+  "LIPH": {
+    "city": "Treviso",
+    "country": "IT",
+    "lat": 45.6484,
+    "lon": 12.1944,
+    "tz": "Europe/Rome"
+  },
+  "LIPQ": {
+    "city": "Trieste",
+    "country": "IT",
+    "lat": 45.8275,
+    "lon": 13.4722,
+    "tz": "Europe/Rome"
+  },
+  "LIPX": {
+    "city": "Verona",
+    "country": "IT",
+    "lat": 45.3957,
+    "lon": 10.8885,
+    "tz": "Europe/Rome"
+  },
   "LIPZ": {
     "city": "Venezia",
     "country": "IT",
     "lat": 45.5053,
     "lon": 12.3519,
+    "tz": "Europe/Rome"
+  },
+  "LIRA": {
+    "city": "Roma",
+    "country": "IT",
+    "lat": 41.7994,
+    "lon": 12.5949,
     "tz": "Europe/Rome"
   },
   "LIRF": {
@@ -307,6 +1154,27 @@
     "lon": 14.2908,
     "tz": "Europe/Rome"
   },
+  "LIRP": {
+    "city": "Pisa",
+    "country": "IT",
+    "lat": 43.6839,
+    "lon": 10.3927,
+    "tz": "Europe/Rome"
+  },
+  "LIRQ": {
+    "city": "Firenze",
+    "country": "IT",
+    "lat": 43.81,
+    "lon": 11.2051,
+    "tz": "Europe/Rome"
+  },
+  "LJLJ": {
+    "city": "Ljubljana",
+    "country": "SI",
+    "lat": 46.2237,
+    "lon": 14.4576,
+    "tz": "Europe/Ljubljana"
+  },
   "LKPR": {
     "city": "Prague",
     "country": "CZ",
@@ -321,12 +1189,68 @@
     "lon": 14.4775,
     "tz": "Europe/Malta"
   },
+  "LOWG": {
+    "city": "Graz",
+    "country": "AT",
+    "lat": 46.9911,
+    "lon": 15.4396,
+    "tz": "Europe/Vienna"
+  },
+  "LOWI": {
+    "city": "Innsbruck",
+    "country": "AT",
+    "lat": 47.2602,
+    "lon": 11.344,
+    "tz": "Europe/Vienna"
+  },
+  "LOWK": {
+    "city": "Klagenfurt am Worthersee",
+    "country": "AT",
+    "lat": 46.6425,
+    "lon": 14.3377,
+    "tz": "Europe/Vienna"
+  },
+  "LOWL": {
+    "city": "Linz",
+    "country": "AT",
+    "lat": 48.2332,
+    "lon": 14.1875,
+    "tz": "Europe/Vienna"
+  },
+  "LOWS": {
+    "city": "Salzburg",
+    "country": "AT",
+    "lat": 47.7933,
+    "lon": 13.0043,
+    "tz": "Europe/Vienna"
+  },
   "LOWW": {
     "city": "Vienna",
     "country": "AT",
     "lat": 48.1103,
     "lon": 16.5697,
     "tz": "Europe/Vienna"
+  },
+  "LPFR": {
+    "city": "Faro",
+    "country": "PT",
+    "lat": 37.0144,
+    "lon": -7.96591,
+    "tz": "Europe/Lisbon"
+  },
+  "LPMA": {
+    "city": "Funchal",
+    "country": "PT",
+    "lat": 32.6979,
+    "lon": -16.7745,
+    "tz": "Atlantic/Madeira"
+  },
+  "LPPD": {
+    "city": "Ponta Delgada",
+    "country": "PT",
+    "lat": 37.7412,
+    "lon": -25.6979,
+    "tz": "Atlantic/Azores"
   },
   "LPPR": {
     "city": "Porto",
@@ -342,11 +1266,39 @@
     "lon": -9.13592,
     "tz": "Europe/Lisbon"
   },
+  "LQSA": {
+    "city": "Sarajevo",
+    "country": "BA",
+    "lat": 43.8246,
+    "lon": 18.3315,
+    "tz": "Europe/Sarajevo"
+  },
+  "LRCL": {
+    "city": "Cluj-Napoca",
+    "country": "RO",
+    "lat": 46.7852,
+    "lon": 23.6862,
+    "tz": "Europe/Bucharest"
+  },
+  "LRIA": {
+    "city": "Iasi",
+    "country": "RO",
+    "lat": 47.1785,
+    "lon": 27.6206,
+    "tz": "Europe/Bucharest"
+  },
   "LROP": {
     "city": "Bucharest",
     "country": "RO",
     "lat": 44.5722,
     "lon": 26.1022,
+    "tz": "Europe/Bucharest"
+  },
+  "LRTR": {
+    "city": "Timisoara",
+    "country": "RO",
+    "lat": 45.8099,
+    "lon": 21.3379,
     "tz": "Europe/Bucharest"
   },
   "LSGG": {
@@ -362,6 +1314,83 @@
     "lat": 47.4647,
     "lon": 8.54917,
     "tz": "Europe/Zurich"
+  },
+  "LTAC": {
+    "city": "Ankara",
+    "country": "TR",
+    "lat": 40.1281,
+    "lon": 32.9951,
+    "tz": "Europe/Istanbul"
+  },
+  "LTAI": {
+    "city": "Antalya",
+    "country": "TR",
+    "lat": 36.8987,
+    "lon": 30.8005,
+    "tz": "Europe/Istanbul"
+  },
+  "LTBJ": {
+    "city": "Izmir",
+    "country": "TR",
+    "lat": 38.2924,
+    "lon": 27.157,
+    "tz": "Europe/Istanbul"
+  },
+  "LTBS": {
+    "city": "Dalaman",
+    "country": "TR",
+    "lat": 36.7131,
+    "lon": 28.7925,
+    "tz": "Europe/Istanbul"
+  },
+  "LTFJ": {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 40.8986,
+    "lon": 29.3092,
+    "tz": "Europe/Istanbul"
+  },
+  "LTFM": {
+    "city": "Arnavutköy, Istanbul",
+    "country": "TR",
+    "lat": 41.27533,
+    "lon": 28.752,
+    "tz": "Europe/Istanbul"
+  },
+  "LUKK": {
+    "city": "Chișinău",
+    "country": "MD",
+    "lat": 46.9277,
+    "lon": 28.931,
+    "tz": "Europe/Chisinau"
+  },
+  "LWSK": {
+    "city": "Skopje",
+    "country": "MK",
+    "lat": 41.9616,
+    "lon": 21.6214,
+    "tz": "Europe/Skopje"
+  },
+  "LYBE": {
+    "city": "Belgrad",
+    "country": "RS",
+    "lat": 44.8184,
+    "lon": 20.3091,
+    "tz": "Europe/Belgrade"
+  },
+  "LYPG": {
+    "city": "Podgorica",
+    "country": "ME",
+    "lat": 42.3594,
+    "lon": 19.2519,
+    "tz": "Europe/Podgorica"
+  },
+  "LYTV": {
+    "city": "Tivat",
+    "country": "ME",
+    "lat": 42.4047,
+    "lon": 18.7233,
+    "tz": "Europe/Podgorica"
   },
   "LZIB": {
     "city": "Bratislava",

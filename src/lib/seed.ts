@@ -17,6 +17,7 @@ type SeedAirport = {
   iata: string;
   name: string;
   note?: string;
+  officialUrl?: string;
   terminals: { name: string; checkpoints: SeedCheckpoint[] }[];
 };
 type SeedFile = {
@@ -45,6 +46,7 @@ export function loadSeedAirports(): Airport[] {
       lat: r.lat,
       lon: r.lon,
       note: a.note ?? null,
+      officialUrl: a.officialUrl ?? null,
       terminals: a.terminals.map((t) => ({
         name: t.name,
         checkpoints: t.checkpoints.map((c) => {
