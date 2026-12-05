@@ -54,6 +54,13 @@ export default async function AirportPage({ params }: PageProps<"/airport/[iata]
       <Verdict airport={airport} />
 
       {airport.note && <p className="mt-4 max-w-3xl rounded-lg border border-sky-200 bg-sky-50 px-4 py-3 text-sm text-sky-950">{airport.note}</p>}
+      {airport.officialUrl && (
+        <p className="mt-3 text-sm">
+          <a href={airport.officialUrl} className="text-sky-700 hover:underline" rel="noopener noreferrer" target="_blank">
+            Official security information from {airport.name} airport ↗
+          </a>
+        </p>
+      )}
 
       <div className="mt-8 space-y-6">
         {airport.terminals.map((t) => (

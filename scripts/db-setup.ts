@@ -28,11 +28,11 @@ async function main() {
   await sql.begin(async (tx) => {
     for (const a of airports) {
       await tx`
-        insert into airports (icao, iata, name, city, country, lat, lon, note, is_active, updated_at)
-        values (${a.icao}, ${a.iata}, ${a.name}, ${a.city}, ${a.country}, ${a.lat}, ${a.lon}, ${a.note}, true, now())
+        insert into airports (icao, iata, name, city, country, lat, lon, note, official_url, is_active, updated_at)
+        values (${a.icao}, ${a.iata}, ${a.name}, ${a.city}, ${a.country}, ${a.lat}, ${a.lon}, ${a.note}, ${a.officialUrl}, true, now())
         on conflict (icao) do update set
           iata = excluded.iata, name = excluded.name, city = excluded.city, country = excluded.country,
-          lat = excluded.lat, lon = excluded.lon, note = excluded.note, is_active = true, updated_at = now()`;
+          lat = excluded.lat, lon = excluded.lon, note = excluded.note, official_url = excluded.official_url, is_active = true, updated_at = now()`;
     }
     await tx`update airports set is_active = false where icao <> all(${airports.map((a) => a.icao)})`;
 

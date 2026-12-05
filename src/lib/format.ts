@@ -22,6 +22,7 @@ export const SOURCE_LABEL: Record<SourceType, string> = {
   "press-release": "Press release",
   news: "News report",
   "personal-observation": "Personal observation",
+  none: "No public source found",
 };
 
 export const TYPE_LABEL: Record<CheckpointType, string> = {

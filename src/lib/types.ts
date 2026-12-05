@@ -9,6 +9,8 @@ export const SOURCE_TYPES = [
   "press-release",
   "news",
   "personal-observation",
+  /** We looked and found nothing. Shown so "unknown" is traceable. */
+  "none",
 ] as const;
 export type SourceType = (typeof SOURCE_TYPES)[number];
 
@@ -50,6 +52,8 @@ export type Airport = {
   lat: number;
   lon: number;
   note: string | null;
+  /** The airport's own security information page, if known. */
+  officialUrl: string | null;
   terminals: Terminal[];
   ct: Coverage;
   liquids: Coverage;
