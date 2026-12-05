@@ -16,6 +16,15 @@ describe("analyzeText", () => {
     expect(analyzeText("bis 2.000 ml").liquids2l).toBe(1);
     expect(analyzeText("2L allowed").liquids2l).toBe(1);
     expect(analyzeText("12 litres").liquids2l).toBe(0);
+    expect(analyzeText("1 Liter Gesamtvolumen").liquids2l).toBe(0);
+  });
+  it("recognises the wording on official airport pages", () => {
+    // Munich, Dec 2026
+    expect(analyzeText("Flüssigkeiten (bis zu zwei Liter pro Einzelbehältnis)").liquids2l).toBe(1);
+    expect(analyzeText("Mehrere Behältnisse unter zwei Litern können mitgeführt werden.").liquids2l).toBe(1);
+    // Frankfurt, Dec 2026
+    expect(analyzeText("Daher dürfen Sie Flüssigkeiten bis zu 2 Litern im Handgepäck mitführen.").liquids2l).toBe(1);
+    expect(analyzeText("die 2-Liter-Regel").liquids2l).toBe(1);
   });
 });
 

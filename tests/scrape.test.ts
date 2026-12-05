@@ -14,6 +14,11 @@ const pages: Record<string, string> = {
 
 let base = "";
 const server = http.createServer((req, res) => {
+  if (req.url === "/blocked") {
+    res.writeHead(403);
+    res.end("Forbidden");
+    return;
+  }
   const body = pages[req.url ?? ""];
   res.writeHead(body ? 200 : 404, { "content-type": "text/html; charset=utf-8" });
   res.end(body ?? "not found");
@@ -58,5 +63,12 @@ describe("checkSource", () => {
   it("reports HTTP errors", async () => {
     const r = await checkSource({ id: "t", icao: "TEST", url: `${base}/missing`, selector: "#main" }, null, published);
     expect(r.error).toBe("HTTP 404");
+    expect(r.blocked).toBe(false);
+  });
+
+  it("marks bot blocking as blocked instead of broken", async () => {
+    const r = await checkSource({ id: "t", icao: "TEST", url: `${base}/blocked`, selector: "#main" }, null, published);
+    expect(r.ok).toBe(false);
+    expect(r.blocked).toBe(true);
   });
 });

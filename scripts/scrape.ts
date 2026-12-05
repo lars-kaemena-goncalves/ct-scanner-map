@@ -48,7 +48,7 @@ async function main() {
     const result = await checkSource(source, previousHash, published.get(source.icao) ?? { ct: [], liquids: [] });
     results.push(result);
 
-    const label = result.ok ? (result.review.length ? "REVIEW" : "OK") : "FAIL";
+    const label = result.ok ? (result.review.length ? "REVIEW" : "OK") : result.blocked ? "BLOCK" : "FAIL";
     console.log(`${label.padEnd(6)} ${source.id}`);
     if (result.error) console.log(`       ${result.error}`);
     if (result.signals) {
@@ -66,9 +66,11 @@ async function main() {
     if (i < sources.length - 1) await sleep(DELAY_MS);
   }
 
-  const failed = results.filter((r) => !r.ok).length;
+  const blocked = results.filter((r) => r.blocked).length;
+  const failed = results.filter((r) => !r.ok && !r.blocked).length;
   const review = results.filter((r) => r.review.length > 0).length;
-  console.log(`\nSummary: ${results.length - failed} ok, ${review} need review, ${failed} failed`);
+  const ok = results.length - failed - blocked;
+  console.log(`\nSummary: ${ok} ok (${review} need review), ${blocked} blocked by the site, ${failed} failed`);
 
   if (sql) {
     await sql.end();
@@ -89,6 +91,7 @@ async function main() {
   }
 
   // A broken selector should turn the GitHub Action red so someone notices.
+  // Sites that block bots are shown on /sources instead, since no code change fixes them.
   if (failed > 0) process.exitCode = 1;
 }
 

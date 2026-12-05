@@ -1,0 +1,24 @@
+name: Inspect source page
+
+# Run manually from the Actions tab to find a CSS selector for a new or broken
+# source. Paste the airport's security page URL and read the log.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "URL of the airport security page"
+        required: true
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run inspect -- "$URL"
+        env:
+          URL: ${{ inputs.url }}
