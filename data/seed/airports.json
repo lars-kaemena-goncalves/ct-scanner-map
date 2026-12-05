@@ -1,0 +1,460 @@
+{
+  "sources": {
+    "travelfree-2026-12": {
+      "url": "https://travelfree.info/100ml-liquid-rule/",
+      "type": "news",
+      "observedAt": "2026-12-03",
+      "title": "100ml Liquid Rule: 90 European Airports Checked"
+    },
+    "fluege-2026-11": {
+      "url": "https://www.fluege.de/travel-insights/information/ct-scanner-flughafen-handgepaeck/",
+      "type": "news",
+      "observedAt": "2026-11-23",
+      "title": "CT-Scanner am Flughafen: Wo die 100-ml-Regel nicht mehr gilt"
+    },
+    "kofferly-2026-03": {
+      "url": "https://kofferly.com/en/posts/ct-scanners-german-airports",
+      "type": "news",
+      "observedAt": "2026-03",
+      "title": "CT Scanners at German Airports"
+    },
+    "muc-official-2026-09": {
+      "url": "https://www.munich-airport.de/sicherheits-und-passkontrolle-3897036",
+      "type": "official-security-page",
+      "observedAt": "2026-09-03",
+      "title": "Sicherheits- und Passkontrolle, Flughafen München"
+    },
+    "fmm-official-2026-09": {
+      "url": "https://www.memmingen-airport.de/fliegen/sicherheits-und-passkontrolle/",
+      "type": "official-security-page",
+      "observedAt": "2026-09-03",
+      "title": "Sicherheits- und Passkontrolle, Memmingen Airport"
+    },
+    "visit-str-2026-08": { "url": null, "type": "personal-observation", "observedAt": "2026-08-11", "title": "Own visit" },
+    "visit-opo-2026-08": { "url": null, "type": "personal-observation", "observedAt": "2026-08-18", "title": "Own visit" },
+    "visit-wro-2026-09": { "url": null, "type": "personal-observation", "observedAt": "2026-09-02", "title": "Own visit" }
+  },
+  "airports": [
+    {
+      "icao": "EDDM", "iata": "MUC", "name": "Munich",
+      "note": "Up to 2 L per container in the security areas of T1 and T2 since 18 Sep 2026. Staff may still refuse individual items.",
+      "terminals": [
+        { "name": "Terminal 1", "checkpoints": [
+          { "name": "Sicherheitskontrolle", "area": "Modul D, Ebene 5", "type": "main", "ct": "yes", "liquids": "yes", "source": "fluege-2026-11" },
+          { "name": "Sicherheitskontrolle", "area": "Pier", "type": "main", "ct": "yes", "liquids": "yes", "source": "fluege-2026-11" }
+        ]},
+        { "name": "Terminal 2", "checkpoints": [
+          { "name": "Zentrale Sicherheitskontrolle", "type": "main", "ct": "yes", "liquids": "yes", "source": "fluege-2026-11" }
+        ]}
+      ]
+    },
+    {
+      "icao": "EDDF", "iata": "FRA", "name": "Frankfurt",
+      "note": "Up to 2 L per person without a bag at CT checkpoints. The 100 ml rule still applies at gates C1, C2, C4, C6 and at transfer checks.",
+      "terminals": [
+        { "name": "Terminal 1", "checkpoints": [
+          { "name": "Security A/Z", "area": "Concourse A/Z", "type": "main", "ct": "yes", "liquids": "yes", "source": "fluege-2026-11" },
+          { "name": "Security B", "area": "Concourse B", "type": "main", "ct": "yes", "liquids": "yes", "source": "fluege-2026-11", "notes": "In March 2026 only B-West was fully CT equipped." },
+          { "name": "Gate security C1, C2, C4, C6", "area": "Concourse C", "type": "main", "ct": "no", "liquids": "no", "source": "fluege-2026-11" },
+          { "name": "Transfer security", "type": "transfer", "ct": "unknown", "liquids": "no", "source": "fluege-2026-11" }
+        ]},
+        { "name": "Terminal 2", "checkpoints": [
+          { "name": "Security D/E", "area": "Concourse D/E", "type": "main", "ct": "no", "liquids": "no", "source": "kofferly-2026-03" }
+        ]},
+        { "name": "Terminal 3", "checkpoints": [
+          { "name": "Central security", "type": "main", "ct": "yes", "liquids": "yes", "source": "fluege-2026-11", "notes": "21 lanes, all CT. Terminal opened 22 Apr 2026." }
+        ]}
+      ]
+    },
+    {
+      "icao": "EDDB", "iata": "BER", "name": "Berlin Brandenburg",
+      "note": "Up to 2 L per person at CT checkpoints. The airport still recommends packing for the 100 ml rule because lane assignment is not predictable.",
+      "terminals": [
+        { "name": "Terminal 1", "checkpoints": [
+          { "name": "Kontrollbereich 1", "type": "main", "ct": "yes", "liquids": "yes", "source": "fluege-2026-11" },
+          { "name": "Kontrollbereich 2", "type": "main", "ct": "no", "liquids": "no", "source": "fluege-2026-11" },
+          { "name": "Kontrollbereich 4", "type": "main", "ct": "no", "liquids": "no", "source": "fluege-2026-11" },
+          { "name": "Kontrollbereich 5", "type": "main", "ct": "yes", "liquids": "yes", "source": "fluege-2026-11" }
+        ]},
+        { "name": "Terminal 2", "checkpoints": [
+          { "name": "Kontrollbereich", "type": "main", "ct": "yes", "liquids": "yes", "source": "fluege-2026-11" }
+        ]}
+      ]
+    },
+    {
+      "icao": "EDDK", "iata": "CGN", "name": "Cologne Bonn",
+      "note": "New central security with 11 CT lanes since July 2026. Up to 2 L per person, no bag, containers must be leak proof.",
+      "terminals": [
+        { "name": "Terminal 1 & 2", "checkpoints": [
+          { "name": "Zentrale Sicherheitskontrolle", "type": "main", "ct": "yes", "liquids": "yes", "source": "fluege-2026-11" }
+        ]}
+      ]
+    },
+    {
+      "icao": "EDDN", "iata": "NUE", "name": "Nuremberg",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [
+          { "name": "Fluggastkontrolle Linienverkehr", "type": "main", "ct": "yes", "liquids": "yes", "source": "fluege-2026-11", "notes": "Six lanes, all CT. Up to 2 L, leak proof, no bag." }
+        ]}
+      ]
+    },
+    {
+      "icao": "EDDL", "iata": "DUS", "name": "Düsseldorf",
+      "note": "CT lanes are signposted on site. Liquids and laptops stay in the bag there, but the 100 ml limit still applies.",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [
+          { "name": "CT lanes (signposted)", "type": "main", "ct": "yes", "liquids": "no", "source": "fluege-2026-11" },
+          { "name": "Conventional lanes", "type": "main", "ct": "no", "liquids": "no", "source": "fluege-2026-11" }
+        ]}
+      ]
+    },
+    {
+      "icao": "EDDS", "iata": "STR", "name": "Stuttgart",
+      "note": "CT lanes let liquids and laptops stay in the bag. The 100 ml limit still applies everywhere.",
+      "terminals": [
+        { "name": "Terminal 1", "checkpoints": [
+          { "name": "Sicherheitskontrolle", "type": "main", "ct": "yes", "liquids": "no", "source": "fluege-2026-11", "notes": "All lanes CT according to fluege.de (Nov 2026). Confirmed on own visit in Aug 2026." }
+        ]},
+        { "name": "Terminal 2", "checkpoints": [
+          { "name": "Sicherheitskontrolle", "type": "main", "ct": "no", "liquids": "no", "source": "visit-str-2026-08" },
+          { "name": "Fastlane", "type": "fastlane", "ct": "no", "liquids": "no", "source": "visit-str-2026-08" },
+          { "name": "Smart Lane", "type": "smartlane", "ct": "no", "liquids": "no", "source": "visit-str-2026-08", "notes": "Free pre-bookable time slot, 72 h to 3 h before departure. Open daily 04:00 to 19:00." }
+        ]},
+        { "name": "Terminal 3", "checkpoints": [
+          { "name": "Sicherheitskontrolle", "type": "main", "ct": "yes", "liquids": "no", "source": "visit-str-2026-08", "notes": "Only some lanes are CT according to fluege.de (Nov 2026)." }
+        ]},
+        { "name": "Terminal 4", "checkpoints": [
+          { "name": "Sicherheitskontrolle", "type": "main", "ct": "no", "liquids": "no", "source": "visit-str-2026-08", "notes": "Terminal 4 is physically separated, so passengers departing from T4 must use this checkpoint." }
+        ]}
+      ]
+    },
+    {
+      "icao": "EDDH", "iata": "HAM", "name": "Hamburg",
+      "note": "Central security between T1 and T2. 100 ml per container in a 1 L bag.",
+      "terminals": [
+        { "name": "Terminal 1 & 2", "checkpoints": [
+          { "name": "Zentrale Sicherheitskontrolle, CT lanes", "type": "main", "ct": "yes", "liquids": "no", "source": "kofferly-2026-03", "notes": "6 of 18 lanes had CT scanners in March 2026." },
+          { "name": "Zentrale Sicherheitskontrolle, conventional lanes", "type": "main", "ct": "no", "liquids": "no", "source": "kofferly-2026-03" }
+        ]}
+      ]
+    },
+    {
+      "icao": "EDDV", "iata": "HAJ", "name": "Hannover",
+      "terminals": [
+        { "name": "All terminals", "checkpoints": [
+          { "name": "Security", "type": "main", "ct": "unknown", "liquids": "no", "source": "fluege-2026-11" }
+        ]}
+      ]
+    },
+    {
+      "icao": "EDJA", "iata": "FMM", "name": "Memmingen",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [
+          { "name": "Main security", "type": "main", "ct": "no", "liquids": "no", "source": "fmm-official-2026-09" },
+          { "name": "Fastlane", "type": "fastlane", "ct": "no", "liquids": "no", "source": "fmm-official-2026-09" }
+        ]}
+      ]
+    },
+    {
+      "icao": "LOWW", "iata": "VIE", "name": "Vienna",
+      "note": "Up to 2 L in all terminals since 3 Jul 2026, no bag needed.",
+      "terminals": [
+        { "name": "Terminal 1", "checkpoints": [
+          { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" }
+        ]},
+        { "name": "Terminal 3", "checkpoints": [
+          { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" }
+        ]}
+      ]
+    },
+    {
+      "icao": "LSZH", "iata": "ZRH", "name": "Zurich",
+      "note": "Up to 2 L since 26 Jun 2026 for trips starting in Zurich. Transfer passengers stay at 100 ml. Flasks must be empty.",
+      "terminals": [
+        { "name": "Check-in 1 & 2", "checkpoints": [
+          { "name": "Departure security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" },
+          { "name": "Transfer security", "type": "transfer", "ct": "unknown", "liquids": "no", "source": "travelfree-2026-12" }
+        ]}
+      ]
+    },
+    {
+      "icao": "LSGG", "iata": "GVA", "name": "Geneva",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [
+          { "name": "Security", "type": "main", "ct": "no", "liquids": "no", "source": "travelfree-2026-12", "notes": "1 L bag, laptops out." }
+        ]}
+      ]
+    },
+    {
+      "icao": "EGLL", "iata": "LHR", "name": "London Heathrow",
+      "note": "Up to 2 L in all four terminals since 23 Jan 2026. Liquids over 100 ml are barred on flights to Australia, powders over 350 g on US flights.",
+      "terminals": [
+        { "name": "Terminal 2", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]},
+        { "name": "Terminal 3", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]},
+        { "name": "Terminal 4", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]},
+        { "name": "Terminal 5", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EGKK", "iata": "LGW", "name": "London Gatwick",
+      "terminals": [
+        { "name": "North Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]},
+        { "name": "South Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EGSS", "iata": "STN", "name": "London Stansted",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "no", "source": "travelfree-2026-12", "notes": "Liquids and laptops stay in the bag, 100 ml limit applies." } ]}
+      ]
+    },
+    {
+      "icao": "EGGW", "iata": "LTN", "name": "London Luton",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "no", "source": "travelfree-2026-12", "notes": "CT inferred: liquids and laptops stay in the bag. 100 ml limit applies." } ]}
+      ]
+    },
+    {
+      "icao": "EGMC", "iata": "SEN", "name": "London Southend",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EGCC", "iata": "MAN", "name": "Manchester",
+      "terminals": [
+        { "name": "All terminals", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "no", "source": "travelfree-2026-12", "notes": "Liquids and laptops stay in the bag, 100 ml limit applies." } ]}
+      ]
+    },
+    {
+      "icao": "EGBB", "iata": "BHX", "name": "Birmingham",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EGGD", "iata": "BRS", "name": "Bristol",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EGPH", "iata": "EDI", "name": "Edinburgh",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EGAA", "iata": "BFS", "name": "Belfast International",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EIDW", "iata": "DUB", "name": "Dublin",
+      "terminals": [
+        { "name": "Terminal 1", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]},
+        { "name": "Terminal 2", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EINN", "iata": "SNN", "name": "Shannon",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EHAM", "iata": "AMS", "name": "Amsterdam Schiphol",
+      "note": "Back to 100 ml since 1 Sep 2024 despite CT scanners. Liquids and laptops stay in the bag.",
+      "terminals": [
+        { "name": "Schiphol Plaza", "checkpoints": [ { "name": "Departure filters", "type": "main", "ct": "yes", "liquids": "no", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EBBR", "iata": "BRU", "name": "Brussels",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Central security", "type": "main", "ct": "no", "liquids": "no", "source": "travelfree-2026-12", "notes": "New scanners planned from 2028, all lanes by summer 2029." } ]}
+      ]
+    },
+    {
+      "icao": "EKCH", "iata": "CPH", "name": "Copenhagen",
+      "terminals": [
+        { "name": "Terminal 2 & 3", "checkpoints": [ { "name": "CPH Security", "type": "main", "ct": "yes", "liquids": "no", "source": "travelfree-2026-12", "notes": "20 CT scanners since May 2026. Awaiting EU approval for more than 100 ml." } ]}
+      ]
+    },
+    {
+      "icao": "EKBI", "iata": "BLL", "name": "Billund",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "ESSA", "iata": "ARN", "name": "Stockholm Arlanda",
+      "terminals": [
+        { "name": "Terminal 5", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "no", "source": "travelfree-2026-12", "notes": "CT inferred: no bag needed, 100 ml items stay in the bag." } ]}
+      ]
+    },
+    {
+      "icao": "EYVI", "iata": "VNO", "name": "Vilnius",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EVRA", "iata": "RIX", "name": "Riga",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [
+          { "name": "Fast Track, family and transit lanes", "type": "fastlane", "ct": "yes", "liquids": "no", "source": "travelfree-2026-12" },
+          { "name": "Standard lanes", "type": "main", "ct": "no", "liquids": "no", "source": "travelfree-2026-12" }
+        ]}
+      ]
+    },
+    {
+      "icao": "LIRF", "iata": "FCO", "name": "Rome Fiumicino",
+      "note": "Up to 2 L since 26 Jul 2025. Flights to the US and Israel from T1 stay at 100 ml.",
+      "terminals": [
+        { "name": "Terminal 1", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]},
+        { "name": "Terminal 3", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "LIML", "iata": "LIN", "name": "Milan Linate",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "LIMC", "iata": "MXP", "name": "Milan Malpensa",
+      "terminals": [
+        { "name": "Terminal 1", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]},
+        { "name": "Terminal 2", "checkpoints": [ { "name": "Security", "type": "main", "ct": "unknown", "liquids": "no", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "LIME", "iata": "BGY", "name": "Milan Bergamo",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "LIRN", "iata": "NAP", "name": "Naples",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12", "notes": "2 L since 1 Dec 2026." } ]}
+      ]
+    },
+    {
+      "icao": "LIPZ", "iata": "VCE", "name": "Venice",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "no", "source": "travelfree-2026-12", "notes": "Liquids up to 1 L total stay in the bag, 100 ml per container." } ]}
+      ]
+    },
+    {
+      "icao": "LMML", "iata": "MLA", "name": "Malta",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "LFPG", "iata": "CDG", "name": "Paris Charles de Gaulle",
+      "terminals": [
+        { "name": "All terminals", "checkpoints": [ { "name": "Security", "type": "main", "ct": "unknown", "liquids": "no", "source": "travelfree-2026-12", "notes": "All lanes to get new scanners by 2030." } ]}
+      ]
+    },
+    {
+      "icao": "LEMD", "iata": "MAD", "name": "Madrid Barajas",
+      "terminals": [
+        { "name": "Terminal 4", "checkpoints": [ { "name": "Main checkpoint", "type": "main", "ct": "yes", "liquids": "no", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "LEPA", "iata": "PMI", "name": "Palma de Mallorca",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "no", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "LEBL", "iata": "BCN", "name": "Barcelona El Prat",
+      "terminals": [
+        { "name": "All terminals", "checkpoints": [ { "name": "Security", "type": "main", "ct": "unknown", "liquids": "no", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "LPPT", "iata": "LIS", "name": "Lisbon",
+      "terminals": [
+        { "name": "Terminal 1", "checkpoints": [ { "name": "Security", "type": "main", "ct": "unknown", "liquids": "no", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "LPPR", "iata": "OPO", "name": "Porto",
+      "terminals": [
+        { "name": "Terminal 1", "checkpoints": [
+          { "name": "Main security", "type": "main", "ct": "no", "liquids": "no", "source": "visit-opo-2026-08" },
+          { "name": "Fastlane", "type": "fastlane", "ct": "yes", "liquids": "no", "source": "visit-opo-2026-08" }
+        ]}
+      ]
+    },
+    {
+      "icao": "EPWA", "iata": "WAW", "name": "Warsaw Chopin",
+      "note": "2 L since late November 2026. Some airport pages still say 100 ml.",
+      "terminals": [
+        { "name": "Terminal A", "checkpoints": [
+          { "name": "Security", "area": "Zone AB", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" },
+          { "name": "Security", "area": "Zone CD", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" },
+          { "name": "Security", "area": "Zone E", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" }
+        ]}
+      ]
+    },
+    {
+      "icao": "EPKK", "iata": "KRK", "name": "Kraków",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" } ]}
+      ]
+    },
+    {
+      "icao": "EPGD", "iata": "GDN", "name": "Gdańsk",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [
+          { "name": "New CT lanes (2)", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12", "notes": "Since July 2026. All lanes planned by spring 2027." },
+          { "name": "Other lanes", "type": "main", "ct": "no", "liquids": "no", "source": "travelfree-2026-12" }
+        ]}
+      ]
+    },
+    {
+      "icao": "EPWR", "iata": "WRO", "name": "Wrocław",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [
+          { "name": "Main security", "type": "main", "ct": "no", "liquids": "no", "source": "visit-wro-2026-09" },
+          { "name": "Fastlane", "type": "fastlane", "ct": "no", "liquids": "no", "source": "visit-wro-2026-09" }
+        ]}
+      ]
+    },
+    {
+      "icao": "LKPR", "iata": "PRG", "name": "Prague",
+      "terminals": [
+        { "name": "Terminal 1", "checkpoints": [ { "name": "Security (non-Schengen)", "type": "main", "ct": "unknown", "liquids": "no", "source": "travelfree-2026-12" } ]},
+        { "name": "Terminal 2", "checkpoints": [ { "name": "Security (Schengen)", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12", "notes": "One bottle up to 2 L plus 100 ml items in the bag." } ]}
+      ]
+    },
+    {
+      "icao": "LZIB", "iata": "BTS", "name": "Bratislava",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "yes", "liquids": "no", "source": "travelfree-2026-12", "notes": "Scanners installed, no approval for more than 100 ml yet." } ]}
+      ]
+    },
+    {
+      "icao": "LROP", "iata": "OTP", "name": "Bucharest Otopeni",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [
+          { "name": "Departure security", "type": "main", "ct": "yes", "liquids": "yes", "source": "travelfree-2026-12" },
+          { "name": "Transfer security", "type": "transfer", "ct": "unknown", "liquids": "no", "source": "travelfree-2026-12" }
+        ]}
+      ]
+    },
+    {
+      "icao": "LGAV", "iata": "ATH", "name": "Athens",
+      "terminals": [
+        { "name": "Main Terminal", "checkpoints": [ { "name": "Security", "type": "main", "ct": "no", "liquids": "no", "source": "travelfree-2026-12", "notes": "New scanners expected early 2027." } ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "str-security",
+    "icao": "EDDS",
+    "url": "https://www.stuttgart-airport.com/de/reisende-besucher/fliegen/rund-ums-fliegen/sicherheitskontrolle",
+    "selector": "#main .text-media__copy"
+  },
+  {
+    "id": "fra-security",
+    "icao": "EDDF",
+    "url": "https://www.frankfurt-airport.com/de/reisevorbereitung/check-in-gepaeck-und-kontrollen/sicherheitskontrolle.html",
+    "selector": "#main-content"
+  },
+  {
+    "id": "muc-security",
+    "icao": "EDDM",
+    "url": "https://www.munich-airport.de/sicherheits-und-passkontrolle-3897036",
+    "selector": "#main .cms-content-rows"
+  },
+  {
+    "id": "fmm-security",
+    "icao": "EDJA",
+    "url": "https://www.memmingen-airport.de/fliegen/sicherheits-und-passkontrolle/",
+    "selector": "main"
+  }
+]
