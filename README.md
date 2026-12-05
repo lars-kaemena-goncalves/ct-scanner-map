@@ -11,12 +11,13 @@ Safe travels and happy landings!
 
 ## What it does
 
-- **List and map** of airports with CT scanners at security, filterable by country, CT and liquid rules.
+- **Search** by airport name, city, IATA or ICAO code, with the most searched airports on the start page.
+- **List and map** of all tracked airports with CT scanners at security, filterable by country, CT and liquid rules.
 - **Terminal and checkpoint detail**: every airport is broken down into terminals and checkpoints, because rollout is often partial (Stuttgart has CT in T1 and T3, not in T2 and T4).
 - **Two separate answers per checkpoint**: does it have a CT scanner (laptops and liquids stay in the bag), and is the 100 ml limit lifted (up to 2 L). Each is `yes`, `no` or `unknown`.
 - **Sources and dates** on every checkpoint, following the trust model in `docs/NOTES.md`.
-- **Daily scraper** that checks official airport security pages, hashes the extracted text to detect changes, and flags pages that contradict the published data. It never changes data itself.
-- **Community votes**: anonymous "correct" and "outdated" votes per checkpoint, one per person, with an optional note. Entries with clearly more outdated votes get a "disputed" badge.
+- **Daily scraper** that checks official airport security pages, hashes the extracted text to detect changes, and flags pages that contradict the published data in the GitHub Action log. It never changes data itself.
+- **Community votes**: anonymous "correct" and "outdated" votes per checkpoint, one per person. "Outdated" requires a short note. Entries with clearly more outdated votes get a "disputed" badge.
 
 ## Tech stack
 
@@ -53,7 +54,7 @@ npm run dev
 
 Checks: `npm run lint`, `npm run typecheck`, `npm test`.
 
-To add a monitored page, find a selector with `npm run inspect -- <url>` (or run the "Inspect source page" workflow in the GitHub Actions tab) and add it to `data/seed/sources.json`. Sites that block automated requests (HTTP 403) show up as "blocked" on `/sources` and do not fail the daily run.
+To add a monitored page, find a selector with `npm run inspect -- <url>` (or run the "Inspect source page" workflow in the GitHub Actions tab) and add it to `data/seed/sources.json`. Sites that block automated requests (HTTP 403) show up as "blocked" in the log and do not fail the daily run.
 
 ## Deploy on Vercel
 

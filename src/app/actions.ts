@@ -8,9 +8,10 @@ import type { Votes } from "@/lib/types";
 export type VoteResult = { ok: true; votes: Votes } | { ok: false; error: string };
 
 const MAX_VOTES_PER_HOUR_PER_IP = 40;
+const MIN_COMMENT_LENGTH = 5;
 
 /**
- * value 1 confirms a checkpoint, -1 says it is wrong or outdated, 0 withdraws the vote.
+ * value 1 confirms a checkpoint, -1 says it is wrong or outdated (a comment is required), 0 withdraws the vote.
  * Each anonymous voter has one vote per checkpoint and can change it.
  */
 export async function castVote(checkpointId: string, value: 1 | -1 | 0, comment?: string): Promise<VoteResult> {
@@ -18,7 +19,10 @@ export async function castVote(checkpointId: string, value: 1 | -1 | 0, comment?
   if (!sql) return { ok: false, error: "Voting is not available yet." };
   if (typeof checkpointId !== "string" || checkpointId.length > 200) return { ok: false, error: "Invalid checkpoint." };
   if (![1, -1, 0].includes(value)) return { ok: false, error: "Invalid vote." };
-  const note = value === -1 && comment ? comment.trim().slice(0, 280) || null : null;
+  const note = value === -1 ? (comment ?? "").trim().slice(0, 280) : null;
+  if (value === -1 && (note ?? "").length < MIN_COMMENT_LENGTH) {
+    return { ok: false, error: "Please say briefly what is outdated." };
+  }
 
   const { voterHash, ipHash } = await voterIdentity();
 
