@@ -13,7 +13,11 @@ export type Result = {
   signals: ScrapeSignals | null;
   review: string[];
   error: string | null;
+  /** The site refused automated access (401, 403, 429). Not a bug on our side, so it does not fail the run. */
+  blocked: boolean;
 };
+
+const BLOCKED_STATUSES = new Set([401, 403, 429]);
 
 const USER_AGENT = "ct-scanner-map/1.0 (+https://github.com/lars-kaemena-goncalves/ct-scanner-map)";
 export const DELAY_MS = 3000;
@@ -53,10 +57,13 @@ async function isAllowed(url: string): Promise<boolean> {
 }
 
 export async function checkSource(source: Source, previousHash: string | null, published: { ct: Tri[]; liquids: Tri[] }): Promise<Result> {
-  const base: Result = { sourceId: source.id, ok: false, httpStatus: null, textHash: null, changed: null, signals: null, review: [], error: null };
+  const base: Result = { sourceId: source.id, ok: false, httpStatus: null, textHash: null, changed: null, signals: null, review: [], error: null, blocked: false };
   try {
     if (!(await isAllowed(source.url))) return { ...base, error: "Disallowed by robots.txt" };
     const { status, body } = await fetchText(source.url);
+    if (BLOCKED_STATUSES.has(status)) {
+      return { ...base, httpStatus: status, blocked: true, error: `HTTP ${status}: the site blocks automated requests` };
+    }
     if (status >= 400) return { ...base, httpStatus: status, error: `HTTP ${status}` };
 
     const $ = cheerio.load(body);

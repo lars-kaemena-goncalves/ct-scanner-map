@@ -53,12 +53,16 @@ npm run dev
 
 Checks: `npm run lint`, `npm run typecheck`, `npm test`.
 
+To add a monitored page, find a selector with `npm run inspect -- <url>` (or run the "Inspect source page" workflow in the GitHub Actions tab) and add it to `data/seed/sources.json`. Sites that block automated requests (HTTP 403) show up as "blocked" on `/sources` and do not fail the daily run.
+
 ## Deploy on Vercel
 
 1. Import this repository on [vercel.com](https://vercel.com/new). No settings need changing.
 2. In the Vercel project, open **Storage** and add a **Neon** Postgres database (free tier). It sets `DATABASE_URL` for you.
 3. Redeploy. The build creates the tables and loads the seed, and voting switches on.
 4. For the daily scraper, add `DATABASE_URL` as a repository secret on GitHub (Settings, Secrets and variables, Actions). Optional: add a `REVALIDATE_SECRET` secret in both GitHub and Vercel, and a `SITE_URL` variable on GitHub with your Vercel URL, so the site refreshes right after each run.
+
+Visitor statistics use Vercel Web Analytics. Enable it once in the Vercel project under **Analytics**.
 
 Preview deployments do not write to the database unless `DB_SETUP_PREVIEW=1` is set.
 

@@ -12,8 +12,11 @@ export const CT_KEYWORDS = [
   "next generation security",
 ];
 
-/** Matches "2 Liter", "2 l", "2 litres", "2.000 ml", "2000 ml", "2 L" and similar. */
-const LIQUIDS_2L = /\b(?:2\s?(?:l|liter|litre|liters|litres|lt)\b|2[.,]?000\s?ml)/gi;
+/**
+ * Matches "2 Liter", "2 Litern", "zwei Liter", "2-Liter", "2 l", "two litres", "2.000 ml" and similar.
+ * Official pages often spell the number out, e.g. Munich: "bis zu zwei Liter pro Einzelbehältnis".
+ */
+const LIQUIDS_2L = /\b(?:(?:2|zwei|two)[\s-]?(?:l|lt|liter|litern|litre|litres|liters)\b|2[.,]?000\s?ml)/gi;
 const LIQUIDS_100ML = /\b100\s?ml\b/gi;
 
 /** Collapses whitespace so cosmetic markup changes do not count as content changes. */
